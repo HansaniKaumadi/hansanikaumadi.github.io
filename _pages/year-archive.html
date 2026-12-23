@@ -1,9 +1,8 @@
 ---
 title: "Blog"
 permalink: /blog/
-lead: "Notes on computational biology, machine learning and medicine."
 description: "Blog posts by Hansani Kaumadi on computational biology, machine learning and medicine."
 redirect_from:
   - /year-archive/
 ---
-{% include post-list.html %}
+{% if site.posts.size > 0 %}{% include post-list.html %}{% else %}<p class="hang">No posts yet.</p>{% endif %}

@@ -1,4 +1,4 @@
-# Links in the header, in order.
+# Links in the header, in order. Blog stays hidden until there is a post in _posts/.
 main:
   - title: "Projects"
     url: /portfolio/

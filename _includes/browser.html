@@ -1,0 +1,17 @@
+{% assign first = 2024 %}{% assign last = site.time | date: '%Y' | plus: 0 %}{% assign cols = last | minus: first | plus: 1 | times: 12 %}{% assign now = site.time | date: '%m' | plus: cols | minus: 12 %}
+<figure class="browser" style="--cols:{{ cols }}">
+  <div class="scroll" tabindex="0" role="group" aria-label="Chart of my work by month">
+    <div class="ruler" aria-hidden="true"><span></span><ol>{% for y in (first..last) %}<li>{{ y }}</li>{% endfor %}</ol></div>
+    <section class="t-work"><h3>Research and work</h3><ul>
+      {% for e in site.data.profile.experience %}{% if e.start %}{% assign to = e.end | default: 'now' %}{% include feature.html from=e.start to=to label=e.short href='/cv/' %}{% endif %}{% endfor %}
+    </ul></section>
+    {% for t in site.data.projects.tracks %}<section class="t-{{ t.id }}"><h3>{{ t.name }}</h3><ul>
+      {% for p in t.projects %}{% assign from = p.month | default: 'now' %}{% assign label = p.short | default: p.title %}{% assign href = '/portfolio/#' | append: p.id %}{% include feature.html from=from to=nil label=label href=href %}{% endfor %}
+    </ul></section>
+    {% endfor %}<section class="t-hardware dense"><h3><a href="{{ '/portfolio/#hardware' | relative_url }}">Hardware coursework</a></h3><ul>
+      {% for p in site.data.projects.hardware %}{% assign y = p.month | slice: 0, 4 | minus: first | times: 12 %}{% assign a = p.month | slice: 5, 2 | plus: y %}<li style="grid-column:{{ a }}" title="{{ p.title }}"><i></i></li>{% endfor %}
+    </ul></section>
+  </div>
+  <figcaption>My work since 2024, drawn the way a genome browser draws genes. Each block sits at the month of the project, and the long bars show how long a role lasted. Click a name to read about it.</figcaption>
+</figure>
+<script>document.querySelector('.browser .scroll').scrollLeft=9999</script>

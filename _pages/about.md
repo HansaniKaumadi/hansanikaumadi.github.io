@@ -1,36 +1,29 @@
 ---
 permalink: /about/
 title: "About"
-lead: "Biomedical engineering undergraduate at the University of Moratuwa, focused on machine learning and computational biology."
-description: "About Hansani Kaumadi: research interests, skills and leadership."
+description: "About Hansani Kaumadi: background, research interests, skills and volunteering."
 redirect_from:
   - /about.html
 ---
 
-<div class="prose" markdown="1">
+<div class="prose hang" markdown="1">
 
-I'm interested in applying machine learning to complex biological systems. My main focus is computational biology and genomics, where data-driven methods can uncover patterns at a scale we couldn't study by hand.
+I study biomedical engineering at the University of Moratuwa, with a minor in mathematics. What interests me most is computational biology, and genomics in particular, because there is far more sequence data than anyone could read by hand.
 
-I've trained models that detect promoters in DNA, and I'm implementing a deep learning splice site predictor. In medical imaging, I've rebuilt coronary arteries in 3D from just a few X-ray views. I'm also part of the Ri-Sō Research Program, studying SARS-CoV-2 mutation hotspots, and I spent six months as a machine learning intern at Braingaze analysing eye gaze time series. My biomedical engineering degree gives me the physiology behind the data.
+I've trained a model that finds promoters in DNA, and I'm working on one that predicts splice sites. I also like medical imaging. My latest project rebuilds coronary arteries in 3D from two X-ray views.
 
-## Research interests
+In 2026 I joined the Ri-Sō Research Program, where I study mutation hotspots in SARS-CoV-2. Before that I spent six months at Braingaze in Barcelona, analysing eye gaze recordings.
 
-- Computational genomics and bioinformatics
-- Neuroscience and EEG analysis
-- Machine learning for medical diagnosis and imaging
-- Molecular dynamics and computational drug design
-- Biomedical signal processing
+Also in 2026, my team StewardWise was a finalist in the Medical Grand Challenge, a medical innovation competition run by the National University of Singapore.
 
-## Beyond engineering
-
-I love dancing and choreography, and I enjoy taking the lead when there's a challenge. I'm also curious about the human mind, and often end up reading about psychology and personality.
+Outside engineering I dance and choreograph. I also read a lot about psychology and personality, and I tend to end up organising things, which is why the volunteering list below is so long.
 
 </div>
 
-## Skills
+<h2 class="hang">Skills</h2>
 
 {% include skills.html %}
 
-## Leadership and volunteering
+<h2 class="hang">Volunteering</h2>
 
 {% include leadership.html %}

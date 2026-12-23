@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Hanken Grotesk, Segoe UI, Helvetica, Arial, sans-serif">
-  <rect width="640" height="400" fill="#f8eef2"/>
-  <g font-size="19" fill="#66535d"><text x="40" y="62">Before splicing</text><text x="40" y="282">After splicing</text></g>
-  <path d="M200 128H440" stroke="#66535d" stroke-width="6"/>
-  <path d="M200 100L320 62L440 100" fill="none" stroke="#1d4fd8" stroke-width="3" stroke-dasharray="7 6"/>
-  <rect x="40" y="100" width="160" height="56" rx="6" fill="#8f1449"/><rect x="440" y="100" width="160" height="56" rx="6" fill="#c2447a"/>
-  <g font-size="22" font-weight="700" text-anchor="middle"><g fill="#fff"><text x="120" y="136">Exon 1</text><text x="520" y="136">Exon 2</text></g>
-  <g fill="#1d4fd8"><text x="219" y="160">GT</text><text x="420" y="160">AG</text></g></g>
-  <text x="320" y="158" font-size="20" text-anchor="middle" fill="#22141c">Intron</text>
-  <g stroke="#1d4fd8" stroke-width="2"><path d="M204 170V188M436 170V188"/></g>
-  <g font-size="18" fill="#22141c"><text x="204" y="208" text-anchor="middle">Donor site</text><text x="436" y="208" text-anchor="middle">Acceptor site</text></g>
-  <rect x="160" y="304" width="160" height="56" fill="#8f1449"/><rect x="320" y="304" width="160" height="56" fill="#c2447a"/>
-  <g font-size="22" font-weight="700" text-anchor="middle" fill="#fff"><text x="240" y="340">Exon 1</text><text x="400" y="340">Exon 2</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Archivo, Arial, Helvetica, sans-serif">
+  <rect width="640" height="330" fill="#fff"/>
+  <g font-size="20" fill="#4b4e5e"><text x="20" y="32">Gene</text><text x="20" y="238">After splicing</text></g>
+  <path d="M170 92H470" stroke="#1f2a8c" stroke-width="3"/>
+  <path d="M225 84l8 8-8 8M265 84l8 8-8 8M367 84l8 8-8 8M407 84l8 8-8 8" fill="none" stroke="#1f2a8c" stroke-width="2.5"/>
+  <path d="M20 66H170V118H20zM470 66H620V118H470z" fill="#1f2a8c"/>
+  <path d="M145 258H295V310H145zM299 258H449V310H299z" fill="#1f2a8c"/>
+  <g font-size="21" font-weight="600" text-anchor="middle" fill="#fff"><text x="95" y="99">Exon 1</text><text x="545" y="99">Exon 2</text><text x="220" y="291">Exon 1</text><text x="374" y="291">Exon 2</text></g>
+  <g font-size="21" text-anchor="middle" fill="#14151f"><text x="320" y="70">Intron</text><text x="190" y="142" font-weight="700">GT</text><text x="450" y="142" font-weight="700">AG</text><text x="190" y="168">donor</text><text x="450" y="168">acceptor</text></g>
 </svg>

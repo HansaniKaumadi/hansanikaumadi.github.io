@@ -18,10 +18,9 @@
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
-  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.math %}
   <script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']]}}</script>
@@ -30,12 +29,11 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="top wrap">
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <header class="top wrap row">
+    {% if page.url == '/' %}<span class="side"></span>{% else %}<a class="brand side" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
     <nav aria-label="Main">
-      {% for link in site.data.navigation.main %}<a href="{{ link.url | relative_url }}"{% if page.url contains link.url or link.url == '/blog/' and page.layout == 'post' %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% for link in site.data.navigation.main %}{% if link.url == '/blog/' and site.posts.size == 0 %}{% continue %}{% endif %}<a href="{{ link.url | relative_url }}"{% if page.url contains link.url or link.url == '/blog/' and page.layout == 'post' %} aria-current="page"{% endif %}>{{ link.title }}</a>
       {% endfor %}
-      <button id="theme" type="button" aria-label="Switch between light and dark" title="Switch between light and dark"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
     </nav>
   </header>
 
@@ -43,14 +41,8 @@
 {{ content }}
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <p class="foot-lead">Want to talk about research, a project or an idea?</p>
-      <p class="foot-mail"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
-      <p class="foot-links">{% include profile-links.html %} <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
-      <p class="foot-small">© {{ site.time | date: '%Y' }} {{ site.title }}</p>
-    </div>
+  <footer class="foot wrap">
+    <p class="hang links"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> {% include profile-links.html %}{% if site.posts.size > 0 %} <a href="{{ '/feed.xml' | relative_url }}">RSS</a>{% endif %}</p>
   </footer>
-  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

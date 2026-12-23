@@ -1,0 +1,11 @@
+{% assign p = include.project %}<article class="row t-{{ include.track }}"{% unless include.plain %} id="{{ p.id }}"{% endunless %}>
+  <p class="side">{% include month.html p=p %}{% if p.team %}<br>Team project{% endif %}<br>{{ p.tools | join: ', ' }}</p>
+  <div class="work{% if p.image %}{% if p.wide %} wide{% else %} pic{% endif %}{% endif %}">
+    <div>
+      <h3>{% if include.plain %}<a href="{{ '/portfolio/#' | append: p.id | relative_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+      <p>{{ p.summary }}</p>
+      {% if p.repo %}<p class="code"><a href="{{ p.repo }}">Code on GitHub</a></p>{% endif %}
+    </div>
+    {% if p.image %}<figure><img src="{{ '/images/projects/' | append: p.image | relative_url }}" alt="{{ p.alt | escape }}">{% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}</figure>{% endif %}
+  </div>
+</article>
