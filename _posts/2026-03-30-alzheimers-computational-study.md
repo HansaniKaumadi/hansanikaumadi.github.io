@@ -2,8 +2,8 @@
 title: "Decoding the 'Molecular Scavenger': How Computational Science Fights Alzheimer's"
 date: 2026-03-30
 permalink: /posts/2026/03/alzheimers-computational-study/
-layout: single
-author_profile: true
+description: "How AlphaFold, molecular docking and QM/MM simulation were used to map where ATP binds an enzyme that clears amyloid beta."
+math: true
 tags:
   - computational biology
   - Alzheimer's

@@ -1,0 +1,3 @@
+<div class="groups">
+{% for g in site.data.profile.leadership %}<section><h3>{{ g.org }}</h3><ul>{% for r in g.roles %}<li><span>{{ r.title }}</span><span class="date">{{ r.date }}</span></li>{% endfor %}</ul></section>
+{% endfor %}</div>

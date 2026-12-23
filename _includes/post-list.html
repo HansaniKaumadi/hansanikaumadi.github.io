@@ -1,0 +1,7 @@
+<ul class="posts">
+{% for post in site.posts limit: include.limit %}  <li>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
+    <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %B %Y' }}</time></p>
+  </li>
+{% endfor %}</ul>

@@ -1,0 +1,4 @@
+<dl class="rows">
+{% for s in site.data.profile.skills %}<div><dt>{{ s.name }}</dt><dd>{{ s.items }}</dd></div>
+{% endfor %}<div><dt>Languages</dt><dd>{{ site.data.profile.languages }}</dd></div>
+</dl>

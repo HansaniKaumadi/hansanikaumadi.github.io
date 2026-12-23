@@ -1,0 +1,104 @@
+# Experience, education, skills and so on. The Home, About and CV pages all read from here.
+
+experience:
+  - role: Research Member, Bioinformatics Track
+    org: Ri-Sō Research Program 2026, IEEE EMBS E-JUST SBC
+    date: May 2026 – Present
+    note: Researching SARS-CoV-2 mutation hotspots.
+    featured: true
+  - role: ML and R&D Engineering Intern
+    org: Braingaze S.L., Barcelona, Spain
+    date: December 2025 – May 2026
+    note: Analysed eye gaze time series with machine learning and statistical methods.
+    featured: true
+  - role: Combined Mathematics Tutor
+    org: Self-employed, Battaramulla
+    date: May 2022 – January 2023
+    note: Tutored Advanced Level students.
+
+education:
+  - role: BSc Engineering (Honours) in Biomedical Engineering, Minor in Mathematics
+    org: University of Moratuwa
+    date: 2023 – Present
+    note: CGPA 3.78 / 4.0 up to semester 6. Dean's List in semesters 4 and 6.
+    featured: true
+  - role: G.C.E. Advanced Level, Physical Science
+    org: Sirimavo Bandaranaike Vidyalaya, Colombo 7
+    date: 2013 – 2022
+    note: 3 As in Mathematics, Physics and Chemistry. Z-score 2.2955.
+
+awards:
+  - role: Finalist team, NUS Medical Grand Challenge
+    org: StewardWise, National University of Singapore
+    date: "2026"
+  - role: Spirit of Outgoing Global Talent and Teacher
+    org: AIESEC in University of Moratuwa
+    date: "2023"
+  - role: Best Achiever of the Year, Physical Science Stream
+    org: Sirimavo Bandaranaike Vidyalaya
+    date: "2021"
+  - role: Higher Distinction, Australian National Chemistry Quiz (Junior Division)
+    org: Royal Australian Chemical Institute
+    date: "2017"
+
+leadership:
+  - org: IEEE EMBS, University of Moratuwa
+    roles:
+      - {title: Vice Chairperson, date: 2025 – Present}
+      - {title: "Co-Chair, Brainstorm 2025", date: 2024 – 2025}
+      - {title: "Organizing Committee, Brainstorm 2024", date: "2024"}
+  - org: IEEE Signal Processing Society
+    roles:
+      - {title: "Editor, SPS Newsletter Magazine", date: "2025"}
+  - org: AIESEC in Sri Lanka
+    roles:
+      - {title: "Account Manager, Business Development", date: 2025 – 2026}
+  - org: AIESEC in University of Moratuwa
+    roles:
+      - {title: "Local Committee Vice President, Outgoing Global Teacher", date: 2024 – 2025}
+      - {title: "Event Manager, Beauty Beyond Ceylon 2.0", date: "2024"}
+      - {title: "Facilitator, LEAD CS 10.0 and 11.0", date: 2023 – 2025}
+      - {title: "Team Leader, Customer Relations", date: 2023 – 2024}
+  - org: Electronic Club, University of Moratuwa
+    roles:
+      - {title: Member of the Board of Editors, date: 2025 – Present}
+      - {title: "Organizing Committee Lead, Events, SLRC 2025", date: "2025"}
+      - {title: Sub Editor, date: 2024 – 2025}
+
+certifications:
+  - org: Johns Hopkins University
+    name: Genomic Data Science
+    courses:
+      - {title: Introduction to Genomic Technologies, date: December 2025}
+      - {title: Python for Genomic Data Science, date: January 2026}
+      - {title: Algorithms for DNA Sequencing, date: February 2026}
+  - org: DeepLearning.AI
+    name: AI for Medicine
+    courses:
+      - {title: AI for Medical Diagnosis, date: December 2025}
+      - {title: AI for Medical Prognosis, date: January 2026}
+      - {title: AI for Medical Treatment, date: June 2026}
+  - org: DeepLearning.AI
+    name: Machine Learning
+    courses:
+      - {title: "Supervised Machine Learning: Regression and Classification", date: June 2024}
+      - {title: Advanced Learning Algorithms, date: September 2024}
+  - org: MathWorks
+    name: MATLAB Onramps
+    courses:
+      - {title: "Curve Fitting, Deep Learning", date: August 2024}
+      - {title: Computer Vision, date: July 2024}
+      - {title: Image Processing, date: June 2024}
+      - {title: Signal Processing, date: May 2024}
+
+skills:
+  - name: Machine learning and data
+    items: PyTorch, TensorFlow, scikit-learn, NumPy, OpenCV, Biopython, Bioconductor
+  - name: Programming
+    items: Python, R, MATLAB, C++, C, JavaScript
+  - name: Writing and tools
+    items: LaTeX, Markdown, GitHub, RStudio, VS Code
+  - name: Hardware
+    items: Altium Designer, SolidWorks, Arduino, Raspberry Pi
+
+languages: Sinhala (native), English (proficient), Spanish (basic)

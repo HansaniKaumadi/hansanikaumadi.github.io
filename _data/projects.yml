@@ -1,0 +1,105 @@
+# Every project on the site, shown in this order.
+#
+# main:      the focus of the portfolio. Shown with a picture on Projects; the first four are also on Home.
+# more:      other machine learning and biology projects. Text only.
+# hardware:  title, date and link only.
+#
+#   title, date      required
+#   summary, tools   for main and more
+#   repo             GitHub link (leave out if the repo is private)
+#   team: true       shows "Team project"
+#   dark: true       for pictures that should fill the frame
+#   image, alt       for main: picture in images/projects/ and a short description of it
+
+main:
+  - title: 3D coronary artery reconstruction
+    date: November 2026
+    summary: A PyTorch reimplementation of 3DGR-CAR (MICCAI 2024), which rebuilds the heart's arteries in 3D from a handful of X-ray views using 3D Gaussians. With only two views, the learned starting point raised average volume overlap from 39.8% to 61.6% over the filtered back-projection baseline.
+    tools: [Python, PyTorch, 3D Gaussians, U-Net]
+    image: coronary-reconstruction.png
+    dark: true
+    alt: Three views of a coronary artery tree with the reconstruction overlaid on the real vessels
+
+  - title: Splice site predictor
+    date: Ongoing
+    summary: An implementation of Splam, the deep learning model published in Genome Biology in 2024 that recognises where introns are cut out of a gene.
+    tools: [Python, Deep learning]
+    image: splice-sites.svg
+    alt: Diagram of two exons joined after the intron between the donor and acceptor sites is removed
+
+  - title: Promoter detection from DNA sequences
+    date: January 2026
+    summary: Finds the regions that switch genes on. Treats DNA as a signal, combining Fourier transform features with k-mer frequencies in a logistic regression model, with an ROC AUC of 0.85 on 22 held-out sequences.
+    tools: [Python, NumPy, scikit-learn]
+    repo: https://github.com/HansaniKaumadi/Genomic-Signal-Processing-Promoter-Detection
+    image: promoter-detection.png
+    alt: Line chart of how often each nucleotide appears at each position in the sequences
+
+  - title: Deep networks from scratch
+    date: October 2026
+    summary: Backpropagation, SGD with momentum and Adam written by hand and checked against PyTorch, then used to study vanishing gradients and residual connections. The final 360,000-parameter CNN reached 80.5% test accuracy on CIFAR-10.
+    tools: [Python, PyTorch]
+    repo: https://github.com/HansaniKaumadi/EN4554-Assignment-2-on-CNNs
+    image: deep-networks.png
+    alt: Line chart showing gradients vanishing in the early layers of a sigmoid network but not in a ReLU network
+
+  - title: Image processing and machine vision
+    date: October 2025
+    summary: Classic vision methods applied to real images. Enhances grey and white matter in brain scans, segments foregrounds, detects blobs, fits shapes with RANSAC and stitches photos with SIFT.
+    tools: [Python, OpenCV, NumPy]
+    repo: https://github.com/HansaniKaumadi/EN3160
+    image: machine-vision.png
+    alt: A brain scan beside versions with the grey matter and the white matter enhanced
+
+  - title: Waste image classification
+    date: October 2025
+    summary: Sorts photos of waste into nine classes with a custom CNN and fine-tuned networks. The best model, VGG16, reached 90% test accuracy on the RealWaste dataset.
+    tools: [Python, PyTorch]
+    repo: https://github.com/HansaniKaumadi/Realwaste-Classification
+    team: true
+    image: waste-classification.png
+    alt: Confusion matrix of the VGG16 model across nine waste classes
+
+more:
+  - title: Single-cell analysis of melanoma
+    date: Ongoing
+    summary: Combines scRNA-seq and scATAC-seq data to study the tumour microenvironment, from quality control and clustering to transcription factor networks.
+    tools: [R, Bioconductor, Seurat]
+
+  - title: Physiological systems modelling
+    date: May 2025
+    summary: Simulations of the heart, respiratory mechanics, dendritic trees, compartmental systems and the Hodgkin-Huxley neuron.
+    tools: [MATLAB, CircAdapt]
+    repo: https://github.com/HansaniKaumadi/physiological-systems-modelling
+
+  - title: Heart disease prediction
+    date: September 2024
+    summary: A logistic regression model on clinical data, with a small web app for entering values and getting a prediction.
+    tools: [Python, scikit-learn, Streamlit]
+    repo: https://github.com/HansaniKaumadi/heart-disease-prediction-model
+
+  - title: Breast cancer prediction
+    date: August 2024
+    summary: Predicts whether a tumour is malignant or benign from the Wisconsin diagnostic dataset.
+    tools: [Python, scikit-learn]
+    repo: https://github.com/HansaniKaumadi/Breast-cancer-predicting-model
+
+  - title: ECG signal processing
+    date: August 2024
+    summary: Filters an ECG recording, analyses its spectrum and removes 50 Hz mains noise with a custom notch filter.
+    tools: [MATLAB]
+    repo: https://github.com/HansaniKaumadi/ECG-simulator-using-MATLAB
+
+  - title: Human motion detection
+    date: March 2025
+    summary: A Raspberry Pi and webcam that spot people with MobileNet SSD and save a frame when they move.
+    tools: [Python, OpenCV, Raspberry Pi]
+    repo: https://github.com/HansaniKaumadi/motion-detection
+
+hardware:
+  - {title: Wireless ECG acquisition system, date: December 2025, team: true, repo: "https://github.com/HansaniKaumadi/Wireless_ECG"}
+  - {title: Zero-gravity lifting mechanism, date: July 2025, team: true, repo: "https://github.com/HansaniKaumadi/Zero-Gravity-Lifting-Mechanism"}
+  - {title: Smart MediBox, date: May 2025, repo: "https://github.com/HansaniKaumadi/smart-medibox"}
+  - {title: Wireless sEMG monitor, date: December 2024, team: true, repo: "https://github.com/HansaniKaumadi/WirelessEMG"}
+  - {title: Dual-mode analog thermometer, date: November 2024, team: true, repo: "https://github.com/HansaniKaumadi/Dual-Mode-Thermometer"}
+  - {title: Stress monitoring device, date: August 2024, team: true, repo: "https://github.com/HansaniKaumadi/Stress_monitor"}

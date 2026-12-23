@@ -1,157 +1,50 @@
-# -------------------------------
-# Basic Site Settings
-# -------------------------------
+# Site settings
+locale: "en-US"
+title: "Hansani Kaumadi"
+description: "Biomedical engineering undergraduate at the University of Moratuwa working on machine learning and computational biology."
+url: "https://hansanikaumadi.github.io"
+baseurl: ""
+repository: "HansaniKaumadi/hansanikaumadi.github.io"
 
-locale                   : "en-US"
-site_theme               : "contrast"
-title                    : "Hansani Kaumadi"
-title_separator          : "-"
-name                     : &name "Hansani Kaumadi"
-description              : &description "Bio Medical Engineering Undergraduate interested in Computational Biology, Genomics, and Machine Learning."
-url                      : "https://hansanikaumadi.github.io"
-baseurl                  : ""
-repository               : "HansaniKaumadi/hansanikaumadi.github.io"
-
-# -------------------------------
-# Author Sidebar Information
-# -------------------------------
-
+# Contact links
 author:
-  avatar           : "hansani_kaumadi.jpg"   # Renamed to remove spaces
-  name             : "Hansani Kaumadi"
-  pronouns         :
-  bio              : "Final-year undergraduate interested in Computational Biology, Genomics and AI-driven biological research."
-  location         : "Sri Lanka"
-  employer         :
-  uri              :
-  email            : "mhansaniky@gmail.com"
+  name: "Hansani Kaumadi"
+  email: "mhansaniky@gmail.com"
+  github: "HansaniKaumadi"
+  linkedin: "hansani-kaumadi"
 
-  # Academic profiles (leave blank if you don't have yet)
-  academia         :
-  arxiv            :
-  googlescholar    :
-  orcid            :
-  pubmed           :
-  researchgate     :
-  semantic         :
-  ssrn             :
-  scopus           :
-  zotero           :
+# Posts dated in the future stay hidden
+future: false
 
-  # Development
-  github           : "hansanikaumadi"
-  kaggle           :
-  stackoverflow    :
+# Jekyll skips folders that start with "_" unless they are listed here.
+# Without this line every page in _pages/ (Projects, Blog, CV...) is a 404.
+include:
+  - _pages
 
-  # Social
-  linkedin         : "hansani-kaumadi"
-  twitter          :
-  medium           :
-  instagram        :
-
-# -------------------------------
-# Publication Categories
-# -------------------------------
-
-publication_category:
-  manuscripts:
-    title: "Research & Projects"
-  conferences:
-    title: "Conference Papers"
-  books:
-    title: "Books"
-
-# -------------------------------
-# Site Settings
-# -------------------------------
-
-breadcrumbs              : false
-words_per_minute         : 180
-future                   : true
-read_more                : "disabled"
-talkmap_link             : false
-
-comments:
-  provider               : false
-
-atom_feed:
-  hide                   : false
-
-# -------------------------------
-# SEO
-# -------------------------------
-
-google_site_verification :
-bing_site_verification   :
-
-# -------------------------------
-# Analytics (disabled for now)
-# -------------------------------
-
-analytics:
-  provider               : false
-
-# -------------------------------
-# Collections
-# -------------------------------
-
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
-
-# -------------------------------
-# Defaults
-# -------------------------------
+# Files needed for development but not on the website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - node_modules
+  - vendor
 
 defaults:
   - scope:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
-
+      layout: post
+      permalink: /posts/:year/:month/:title/
   - scope:
       path: ""
       type: pages
     values:
-      layout: single
-      author_profile: true
-
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-
-# -------------------------------
-# Markdown
-# -------------------------------
+      layout: page
 
 markdown: kramdown
 highlighter: rouge
-
-# -------------------------------
-# Plugins (GitHub Pages compatible)
-# -------------------------------
 
 plugins:
   - jekyll-feed

@@ -1,0 +1,8 @@
+<ul class="entries">
+{% for e in include.items %}{% if include.featured and e.featured != true %}{% continue %}{% endif %}  <li>
+    <h3>{{ e.role }}</h3>
+    <p class="org">{{ e.org }}</p>
+    <p class="date">{{ e.date }}</p>
+    {% if e.note %}<p>{{ e.note }}</p>{% endif %}
+  </li>
+{% endfor %}</ul>

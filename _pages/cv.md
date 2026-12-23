@@ -1,16 +1,33 @@
 ---
 title: "CV"
 permalink: /cv/
-author_profile: true
+description: "CV of Hansani Kaumadi: experience, education, awards, leadership and certifications."
 ---
 
-## Curriculum Vitae
+<p><a class="btn" href="{{ '/files/Hansani_Kaumadi_CV.pdf' | relative_url }}">Download CV (PDF)</a></p>
 
-You can download my CV here:
+## Experience
 
-👉 [Download CV](../files/Hansani_Kaumadi_CV.pdf)
+{% include entries.html items=site.data.profile.experience %}
 
-## View CV Inline
+## Education
 
-<iframe src="../files/Hansani_Kaumadi_CV.pdf" width="100%" height="800px">
-</iframe>
+{% include entries.html items=site.data.profile.education %}
+
+## Awards
+
+{% include entries.html items=site.data.profile.awards %}
+
+## Skills
+
+{% include skills.html %}
+
+## Leadership and volunteering
+
+{% include leadership.html %}
+
+## Certifications
+
+<div class="groups">
+{% for c in site.data.profile.certifications %}<section><h3>{{ c.name }}</h3><p class="org">{{ c.org }}</p><ul>{% for r in c.courses %}<li><span>{{ r.title }}</span><span class="date">{{ r.date }}</span></li>{% endfor %}</ul></section>
+{% endfor %}</div>

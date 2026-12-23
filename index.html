@@ -1,11 +1,38 @@
 ---
-layout: default
+layout: home
 ---
-<!DOCTYPE html>
-<html>
-<body>
-<h1>If you see this, Jekyll is ALIVE!</h1>
-<p>Rebuild time: 2026-03-30 20:05</p>
-<a href="/year-archive/">Go to Blog</a>
-</body>
-</html>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hansani Kaumadi</h1>
+    <p class="hero-lead">I use machine learning to find patterns in biological data, from DNA sequences to medical images.</p>
+    <p>Final-year biomedical engineering undergraduate at the University of Moratuwa, Sri Lanka, focused on computational biology and genomics.</p>
+    <p class="actions"><a class="btn" href="{{ '/portfolio/' | relative_url }}">See projects</a> <a class="btn ghost" href="{{ '/cv/' | relative_url }}">Read CV</a></p>
+    <p class="hero-links">{% include profile-links.html %} <a href="mailto:{{ site.author.email }}">Email</a></p>
+  </div>
+  <img class="hero-photo" src="{{ '/images/hansani_kaumadi.jpg' | relative_url }}" alt="Hansani Kaumadi smiling in a lecture hall" width="1080" height="1056">
+</section>
+
+<section class="wrap band">
+  <div class="sechead"><h2>Selected projects</h2><a href="{{ '/portfolio/' | relative_url }}">All projects</a></div>
+  <div class="cards two">
+    {% for p in site.data.projects.main limit: 4 %}{% include project-card.html project=p %}{% endfor %}
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap band">
+    <div class="sechead"><h2>From the blog</h2><a href="{{ '/blog/' | relative_url }}">All posts</a></div>
+    {% include post-list.html limit=3 %}
+  </div>
+</section>
+
+<section class="wrap band split">
+  <div>
+    <h2>Experience</h2>
+    {% include entries.html items=site.data.profile.experience featured=true %}
+  </div>
+  <div>
+    <h2>Education</h2>
+    {% include entries.html items=site.data.profile.education featured=true %}
+  </div>
+</section>
