@@ -20,24 +20,7 @@ Also in 2026, my team StewardWise was a finalist in the Medical Grand Challenge,
 I'm the chairperson of IEEE EMBS at the University of Moratuwa. I also dance and choreograph, read a lot about psychology and personality, and tend to end up organising things, which is why the volunteering list below is so long.
 
 </div>
-<div class="about-pics">
-  <img class="dna" src="{{ '/images/dna.svg' | relative_url }}" alt="Drawing of a DNA double helix" width="680" height="270">
-  <figure>
-    <img src="{{ '/images/logos/moratuwa.png' | relative_url }}" alt="University of Moratuwa crest" width="233" height="308">
-    <figcaption>Biomedical engineering, University of Moratuwa</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/images/logos/ieee-embs.png' | relative_url }}" alt="IEEE EMBS logo" width="310" height="108">
-    <figcaption>Chairperson, IEEE EMBS, University of Moratuwa</figcaption>
-  </figure>
-  <figure class="pair">
-    <div>
-      <img src="{{ '/images/logos/nus.png' | relative_url }}" alt="National University of Singapore crest" width="329" height="420">
-      <img src="{{ '/images/logos/mgc.png' | relative_url }}" alt="Medical Grand Challenge logo" width="819" height="320">
-    </div>
-    <figcaption>Finalist, NUS Medical Grand Challenge 2026</figcaption>
-  </figure>
-</div>
+<img class="about-photo" src="{{ '/images/hansani_kaumadi.jpg' | relative_url }}" alt="Hansani Kaumadi smiling in a lecture hall" width="1080" height="1056">
 </div>
 
 ## Skills
