@@ -1,0 +1,1 @@
+<p class="meta">{% if include.p.ongoing %}Ongoing{% else %}{{ include.p.month | append: '-01' | date: '%B %Y' }}{% endif %}{% if include.p.team %}, team project{% endif %}{% if include.p.tools %}<br>{{ include.p.tools | join: ', ' }}{% endif %}</p>

@@ -1,5 +1,8 @@
-{% for e in include.items %}<div class="row entry">
-  <p class="side">{{ e.date }}</p>
-  <div><h3>{{ e.role }}</h3><p>{{ e.org }}</p>{% if e.note %}<p>{{ e.note }}</p>{% endif %}</div>
-</div>
-{% endfor %}
+<ul class="entries">
+{% for e in include.items %}{% if include.featured and e.featured != true %}{% continue %}{% endif %}  <li>
+    <h3>{{ e.role }}</h3>
+    <p class="org">{{ e.org }}</p>
+    <p class="date">{{ e.date }}</p>
+    {% if e.note %}<p>{{ e.note }}</p>{% endif %}
+  </li>
+{% endfor %}</ul>

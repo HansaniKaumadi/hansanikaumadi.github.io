@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Hanken Grotesk, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#e8f3f1"/>
+  <circle cx="110" cy="200" r="62" fill="#fff" stroke="#48606a" stroke-width="4"/><circle cx="118" cy="208" r="25" fill="#48606a"/>
+  <path d="M182 176C215 150 225 122 252 110M182 224C215 250 225 278 252 290M432 110C460 122 470 150 492 176M432 290C460 278 470 250 492 224" fill="none" stroke="#48606a" stroke-width="3"/>
+  <rect x="256" y="76" width="172" height="68" fill="#1259a8"/><rect x="256" y="256" width="172" height="68" fill="#17734f"/>
+  <g font-size="22" font-weight="700" text-anchor="middle" fill="#fff"><text x="342" y="118">scRNA-seq</text><text x="342" y="298">scATAC-seq</text></g>
+  <g font-size="19" text-anchor="middle" fill="#10242b"><text x="342" y="170">active genes</text><text x="342" y="350">open DNA</text><text x="110" y="296">Tumour cells</text><text x="546" y="296">Cell types</text></g>
+  <g fill="#1259a8"><circle cx="520" cy="166" r="12"/><circle cx="545" cy="150" r="12"/><circle cx="543" cy="178" r="12"/></g>
+  <g fill="#17734f"><circle cx="520" cy="226" r="12"/><circle cx="542" cy="244" r="12"/><circle cx="516" cy="253" r="12"/></g>
+  <g fill="#48606a"><circle cx="582" cy="200" r="12"/><circle cx="600" cy="222" r="12"/><circle cx="575" cy="226" r="12"/></g>
+</svg>

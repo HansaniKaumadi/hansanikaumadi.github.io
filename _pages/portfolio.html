@@ -3,9 +3,25 @@ title: "Projects"
 permalink: /portfolio/
 description: "Projects by Hansani Kaumadi in genomics, medical imaging, computer vision and machine learning."
 ---
-{% for t in site.data.projects.tracks %}<h2 class="hang t-{{ t.id }}">{{ t.name }}</h2>
-{% for p in t.projects %}{% include project.html project=p track=t.id %}{% endfor %}{% endfor %}
-<h2 class="hang t-hardware" id="hardware">Hardware coursework</h2>
-<div class="row"><ul class="dated main">
-{% for p in site.data.projects.hardware %}<li><a href="{{ p.repo }}">{{ p.title }}</a> <span>{% include month.html p=p %}{% if p.team %}, team project{% endif %}</span></li>
-{% endfor %}</ul></div>
+<div class="cards two">
+{% for p in site.data.projects.main %}{% include project-card.html project=p %}{% endfor %}
+</div>
+
+<h2>Machine learning and vision</h2>
+<div class="cards three">
+{% for p in site.data.projects.learning %}{% include project-card.html project=p %}{% endfor %}
+</div>
+
+<h2>Smaller projects</h2>
+<ul class="more">
+{% for p in site.data.projects.more %}  <li>
+    <h3><a href="{{ p.repo }}">{{ p.title }}</a></h3>
+    <p>{{ p.summary }}</p>
+    {% include project-meta.html p=p %}
+  </li>
+{% endfor %}</ul>
+
+<h2>Hardware coursework</h2>
+<ul class="brief">
+{% for p in site.data.projects.hardware %}  <li><a href="{{ p.repo }}">{{ p.title }}</a> <span class="date">{{ p.month | append: '-01' | date: '%B %Y' }}{% if p.team %}, team project{% endif %}</span></li>
+{% endfor %}</ul>

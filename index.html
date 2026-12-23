@@ -1,23 +1,39 @@
 ---
 layout: default
 ---
-<div class="wrap">
-  <section class="row intro">
-    <img class="side" src="{{ '/images/hansani_kaumadi.jpg' | relative_url }}" alt="Hansani Kaumadi" width="1080" height="1056">
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hansani Kaumadi</h1>
+    <p class="hero-lead">I use machine learning on biological data, mostly DNA sequences and medical images.</p>
+    <p>I'm a final-year biomedical engineering student at the University of Moratuwa in Sri Lanka. In 2026 I studied mutation hotspots in SARS-CoV-2 with the Ri-Sō Research Program, and my team was a finalist in the NUS Medical Grand Challenge.</p>
+    <p class="actions"><a class="btn" href="{{ '/portfolio/' | relative_url }}">See projects</a> <a class="btn ghost" href="{{ '/cv/' | relative_url }}">Read CV</a></p>
+    <p class="hero-links">{% include profile-links.html %} <a href="mailto:{{ site.author.email }}">Email</a></p>
+  </div>
+  <img class="hero-photo" src="{{ '/images/hansani_kaumadi.jpg' | relative_url }}" alt="Hansani Kaumadi smiling in a lecture hall" width="1080" height="1056">
+</section>
+
+<section class="wrap band">
+  <div class="sechead"><h2>Selected projects</h2><a href="{{ '/portfolio/' | relative_url }}">All projects</a></div>
+  <div class="cards two">
+    {% for p in site.data.projects.main %}{% include project-card.html project=p %}{% endfor %}
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}<section class="wrap band">
+  <div class="sechead"><h2>From the blog</h2><a href="{{ '/blog/' | relative_url }}">All posts</a></div>
+  {% include post-list.html limit=3 %}
+</section>{% endif %}
+
+<section class="tint">
+  <div class="wrap band split">
     <div>
-      <h1>Hansani Kaumadi</h1>
-      <p>I'm a final-year biomedical engineering student at the University of Moratuwa in Sri Lanka. I use machine learning on biological data, mostly DNA sequences and medical images.</p>
-      <p>At the moment I'm studying mutation hotspots in SARS-CoV-2 with the Ri-Sō Research Program. My team, StewardWise, was also a finalist in the 2026 NUS Medical Grand Challenge in Singapore.</p>
-      <p class="links"><a href="mailto:{{ site.author.email }}">Email</a> {% include profile-links.html %}</p>
+      <h2>Experience</h2>
+      {% include entries.html items=site.data.profile.experience featured=true %}
     </div>
-  </section>
-
-  {% include browser.html %}
-
-  <h2 class="hang">Selected projects</h2>
-  {% for i in (1..5) %}{% for t in site.data.projects.tracks %}{% for p in t.projects %}{% if p.home == i %}{% include project.html project=p track=t.id plain=true %}{% endif %}{% endfor %}{% endfor %}{% endfor %}
-  <p class="hang"><a href="{{ '/portfolio/' | relative_url }}">See all projects</a></p>
-
-  {% if site.posts.size > 0 %}<h2 class="hang">Latest post</h2>
-  {% include post-list.html limit=1 %}{% endif %}
-</div>
+    <div>
+      <h2>Education and awards</h2>
+      {% include entries.html items=site.data.profile.education featured=true %}
+      {% include entries.html items=site.data.profile.awards featured=true %}
+    </div>
+  </div>
+</section>

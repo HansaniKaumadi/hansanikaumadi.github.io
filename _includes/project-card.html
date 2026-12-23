@@ -1,0 +1,7 @@
+{% assign p = include.project %}<article class="card{% if p.wide %} wide{% endif %}">
+  <div class="shot{% unless p.fill or p.wide or p.image contains '.svg' %} fit{% endunless %}"><img src="{{ '/images/projects/' | append: p.image | relative_url }}" alt="{{ p.alt | escape }}" loading="lazy"></div>
+  {% if p.caption %}<p class="caption">{{ p.caption }}</p>{% endif %}
+  <h3>{% if p.repo %}<a href="{{ p.repo }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p>{{ p.summary }}</p>
+  {% include project-meta.html p=p %}
+</article>

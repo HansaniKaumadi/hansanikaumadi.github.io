@@ -1,32 +1,33 @@
 ---
 title: "CV"
 permalink: /cv/
-description: "CV of Hansani Kaumadi: experience, education, awards, skills and certificates."
+description: "CV of Hansani Kaumadi: experience, education, awards, leadership and certifications."
 ---
 
-<p class="hang"><a href="{{ '/files/Hansani_Kaumadi_CV.pdf' | relative_url }}">Download the PDF</a></p>
+<p><a class="btn" href="{{ '/files/Hansani_Kaumadi_CV.pdf' | relative_url }}">Download CV (PDF)</a></p>
 
-<h2 class="hang">Experience</h2>
+## Experience
 
 {% include entries.html items=site.data.profile.experience %}
 
-<h2 class="hang">Education</h2>
+## Education
 
 {% include entries.html items=site.data.profile.education %}
 
-<h2 class="hang">Awards</h2>
+## Awards
 
 {% include entries.html items=site.data.profile.awards %}
 
-<h2 class="hang">Skills</h2>
+## Skills
 
 {% include skills.html %}
 
-<h2 class="hang">Volunteering</h2>
+## Volunteering
 
 {% include leadership.html %}
 
-<h2 class="hang">Certificates</h2>
+## Certificates
 
-{% for c in site.data.profile.certifications %}<div class="row entry"><h3 class="side">{{ c.name }}<br><span>{{ c.org }}</span></h3><ul class="dated">{% for r in c.courses %}<li>{{ r.title }} <span>{{ r.date }}</span></li>{% endfor %}</ul></div>
-{% endfor %}
+<div class="groups">
+{% for c in site.data.profile.certifications %}<section><h3>{{ c.name }}</h3><p class="org">{{ c.org }}</p><ul>{% for r in c.courses %}<li><span>{{ r.title }}</span><span class="date">{{ r.date }}</span></li>{% endfor %}</ul></section>
+{% endfor %}</div>

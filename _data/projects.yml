@@ -1,139 +1,113 @@
-# Every project on the site. The home page chart and the Projects page both read from here.
+# Every project on the site, shown in this order.
 #
-# Each track is one field of work with its own colour (colours are in assets/css/site.css).
+# main:      the focus of the portfolio, shown on the home page and at the top of Projects
+# learning:  machine learning and vision, shown as smaller cards on Projects
+# more:      text only
+# hardware:  title, date and link only
 #
-#   id               a short name for links, with no spaces
-#   title, summary   required
-#   short            shorter title for the home page chart (optional)
+#   title            required
 #   month            "2026-11", or use  ongoing: true
-#   tools            list of tools used
+#   summary, tools   for everything except hardware
 #   repo             GitHub link (leave out if the repo is private)
 #   team: true       shows "Team project"
-#   home: 1          also shows it on the home page, in this position (1 to 5)
 #   image, alt       picture in images/projects/ and a short description of it
 #   caption          line under the picture (optional)
+#   wide: true       the card takes the full width
+#   fill: true       the picture fills its frame (leave out for charts)
 
-tracks:
-  - id: genomics
-    name: Genomics
-    projects:
-      - id: splice
-        title: Splice site predictor
-        ongoing: true
-        summary: "When a gene is read, the introns are cut out and the exons joined up. I'm implementing Splam, a deep learning model published in Genome Biology in 2024 that predicts where those cuts happen."
-        home: 2
-        tools: [Python, deep learning]
-        image: splice-sites.svg
-        alt: Two exons with an intron between them, and the same exons joined once the intron is cut out
+main:
+  - title: Coronary arteries in 3D from two X-rays
+    month: "2026-11"
+    summary: "3DGR-CAR is a MICCAI 2024 paper that rebuilds heart arteries from very few X-ray views using 3D Gaussians. The authors' public code leaves out the first stage, so I wrote it in PyTorch along with the X-ray projector. With two views, average volume overlap went from 39.8% with filtered back-projection to 61.6%."
+    tools: [Python, PyTorch, U-Net]
+    image: coronary-reconstruction.png
+    wide: true
+    alt: The same coronary artery tree from three directions with the reconstruction laid over it
+    caption: One test case from three directions. Blue is the real artery, red is the reconstruction, and purple is where they overlap.
 
-      - id: melanoma
-        title: Single-cell analysis of melanoma
-        short: Melanoma single cells
-        ongoing: true
-        summary: "I'm combining scRNA-seq and scATAC-seq data to study the cells in and around melanoma tumours, and which transcription factors are active in them."
-        home: 3
-        tools: [R, Bioconductor, Seurat]
+  - title: Splice site predictor
+    ongoing: true
+    summary: "When a gene is read, the introns are cut out and the exons joined up. I'm implementing Splam, a deep learning model published in Genome Biology in 2024 that predicts where those cuts happen."
+    tools: [Python, deep learning]
+    image: splice-sites.svg
+    alt: Two exons with an intron between them, and the same exons joined once the intron is cut out
 
-      - id: promoter
-        title: Promoter detection
-        month: "2026-01"
-        summary: "Promoters are the stretches of DNA where transcription starts. I treated each sequence as a signal and gave a logistic regression model its Fourier features and k-mer counts. It reached an ROC AUC of 0.85 on 22 sequences it hadn't seen."
-        home: 4
-        tools: [Python, NumPy, scikit-learn]
-        repo: https://github.com/HansaniKaumadi/Genomic-Signal-Processing-Promoter-Detection
-        image: promoter-detection.png
-        alt: Line chart of how often each nucleotide appears at each position in the sequences
+  - title: Single-cell analysis of melanoma
+    ongoing: true
+    summary: "I'm combining scRNA-seq and scATAC-seq data to study the cells in and around melanoma tumours, and which transcription factors are active in them."
+    tools: [R, Bioconductor, Seurat]
+    image: single-cell.svg
+    alt: Diagram of tumour cells measured with scRNA-seq and scATAC-seq, then grouped into cell types
 
-  - id: medical
-    name: Medical imaging and physiology
-    projects:
-      - id: coronary
-        title: Coronary arteries in 3D from two X-rays
-        short: Coronary arteries in 3D
-        month: "2026-11"
-        summary: "3DGR-CAR is a MICCAI 2024 paper that rebuilds heart arteries from very few X-ray views using 3D Gaussians. The authors' public code leaves out the first stage, so I wrote it in PyTorch along with the X-ray projector. With two views, average volume overlap went from 39.8% with filtered back-projection to 61.6%."
-        home: 1
-        tools: [Python, PyTorch, U-Net]
-        image: coronary-reconstruction.png
-        wide: true
-        alt: The same coronary artery tree from three directions with the reconstruction laid over it
-        caption: One test case from three directions. Blue is the real artery, red is the reconstruction, and purple is where they overlap.
+  - title: Promoter detection
+    month: "2026-01"
+    summary: "Promoters are the stretches of DNA where transcription starts. I treated each sequence as a signal and gave a logistic regression model its Fourier features and k-mer counts. It reached an ROC AUC of 0.85 on 22 sequences it hadn't seen."
+    tools: [Python, NumPy, scikit-learn]
+    repo: https://github.com/HansaniKaumadi/Genomic-Signal-Processing-Promoter-Detection
+    image: promoter-detection.png
+    alt: Line chart of how often each nucleotide appears at each position in the sequences
 
-      - id: modelling
-        title: Physiological systems modelling
-        short: Physiology models
-        month: "2025-05"
-        summary: "Simulations of the heart, breathing mechanics, dendritic trees, compartment models and the Hodgkin-Huxley neuron."
-        home: 5
-        tools: [MATLAB, CircAdapt]
-        repo: https://github.com/HansaniKaumadi/physiological-systems-modelling
-        image: physiology.png
-        alt: Pressure and volume of the left ventricle over one heartbeat, with handwritten numbers and arrows
-        caption: One heartbeat as a pressure-volume loop, with my notes from the assignment.
+  - title: Physiological systems modelling
+    month: "2025-05"
+    summary: "Simulations of the heart, breathing mechanics, dendritic trees, compartment models and the Hodgkin-Huxley neuron."
+    tools: [MATLAB, CircAdapt]
+    repo: https://github.com/HansaniKaumadi/physiological-systems-modelling
+    fill: true
+    image: physiology.png
+    alt: Pressure and volume of the left ventricle over one heartbeat, with handwritten numbers and arrows
+    caption: One heartbeat as a pressure-volume loop, with my notes from the assignment.
 
-      - id: ecg
-        title: ECG signal processing
-        month: "2024-08"
-        summary: "Filtering an ECG recording, looking at its spectrum, and removing 50 Hz mains noise with a notch filter."
-        tools: [MATLAB]
-        repo: https://github.com/HansaniKaumadi/ECG-simulator-using-MATLAB
+learning:
+  - title: Neural networks from scratch
+    month: "2026-10"
+    summary: "I wrote backpropagation, SGD with momentum and Adam by hand and checked them against PyTorch, then looked at vanishing gradients and residual connections. My final CNN has about 360,000 parameters and scored 80.5% on the CIFAR-10 test set."
+    tools: [Python, PyTorch]
+    repo: https://github.com/HansaniKaumadi/EN4554-Assignment-2-on-CNNs
+    image: deep-networks.png
+    alt: Line chart showing gradients vanishing in the early layers of a sigmoid network but not in a ReLU network
 
-  - id: learning
-    name: Machine learning and vision
-    projects:
-      - id: networks
-        title: Neural networks from scratch
-        month: "2026-10"
-        summary: "I wrote backpropagation, SGD with momentum and Adam by hand and checked them against PyTorch, then looked at vanishing gradients and residual connections. My final CNN has about 360,000 parameters and scored 80.5% on the CIFAR-10 test set."
-        tools: [Python, PyTorch]
-        repo: https://github.com/HansaniKaumadi/EN4554-Assignment-2-on-CNNs
-        image: deep-networks.png
-        alt: Line chart showing gradients vanishing in the early layers of a sigmoid network but not in a ReLU network
+  - title: Image processing and machine vision
+    month: "2025-10"
+    summary: "Coursework in classic methods: bringing out grey and white matter in a brain scan, blob detection, my own RANSAC line and circle fitting, and stitching photos with SIFT."
+    tools: [Python, OpenCV, NumPy]
+    repo: https://github.com/HansaniKaumadi/EN3160
+    image: machine-vision.png
+    alt: A brain scan beside versions with the grey matter and the white matter enhanced
 
-      - id: vision
-        title: Image processing and machine vision
-        short: Machine vision
-        month: "2025-10"
-        summary: "Coursework in classic methods: bringing out grey and white matter in a brain scan, blob detection, my own RANSAC line and circle fitting, and stitching photos with SIFT."
-        tools: [Python, OpenCV, NumPy]
-        repo: https://github.com/HansaniKaumadi/EN3160
-        image: machine-vision.png
-        alt: A brain scan beside versions with the grey matter and the white matter enhanced
+  - title: Waste image classification
+    month: "2025-10"
+    summary: "We trained our own CNN and fine-tuned several existing networks to sort photos of waste into nine classes. VGG16 did best, with 90% test accuracy on the RealWaste dataset."
+    tools: [Python, PyTorch]
+    repo: https://github.com/HansaniKaumadi/Realwaste-Classification
+    team: true
+    image: waste-classification.png
+    alt: Confusion matrix of the VGG16 model across nine waste classes
 
-      - id: waste
-        title: Waste image classification
-        short: Waste sorting
-        month: "2025-10"
-        summary: "We trained our own CNN and fine-tuned several existing networks to sort photos of waste into nine classes. VGG16 did best, with 90% test accuracy on the RealWaste dataset."
-        tools: [Python, PyTorch]
-        repo: https://github.com/HansaniKaumadi/Realwaste-Classification
-        team: true
-        image: waste-classification.png
-        alt: Confusion matrix of the VGG16 model across nine waste classes
+more:
+  - title: Heart disease prediction
+    month: "2024-09"
+    summary: "Logistic regression on clinical data, with a small web app where you type in the values and get a prediction."
+    tools: [Python, scikit-learn, Streamlit]
+    repo: https://github.com/HansaniKaumadi/heart-disease-prediction-model
 
-      - id: heart
-        title: Heart disease prediction
-        month: "2024-09"
-        summary: "Logistic regression on clinical data, with a small web app where you type in the values and get a prediction."
-        tools: [Python, scikit-learn, Streamlit]
-        repo: https://github.com/HansaniKaumadi/heart-disease-prediction-model
+  - title: Breast cancer prediction
+    month: "2024-08"
+    summary: "Uses the Wisconsin dataset to predict whether a tumour is malignant or benign."
+    tools: [Python, scikit-learn]
+    repo: https://github.com/HansaniKaumadi/Breast-cancer-predicting-model
 
-      - id: breast
-        title: Breast cancer prediction
-        month: "2024-08"
-        summary: "Uses the Wisconsin dataset to predict whether a tumour is malignant or benign."
-        tools: [Python, scikit-learn]
-        repo: https://github.com/HansaniKaumadi/Breast-cancer-predicting-model
+  - title: ECG signal processing
+    month: "2024-08"
+    summary: "Filtering an ECG recording, looking at its spectrum, and removing 50 Hz mains noise with a notch filter."
+    tools: [MATLAB]
+    repo: https://github.com/HansaniKaumadi/ECG-simulator-using-MATLAB
 
-      - id: motion
-        title: Human motion detection
-        short: Motion detection
-        month: "2025-03"
-        summary: "A Raspberry Pi and a webcam that find people with MobileNet SSD and save a frame when they move."
-        tools: [Python, OpenCV, Raspberry Pi]
-        repo: https://github.com/HansaniKaumadi/motion-detection
+  - title: Human motion detection
+    month: "2025-03"
+    summary: "A Raspberry Pi and a webcam that find people with MobileNet SSD and save a frame when they move."
+    tools: [Python, OpenCV, Raspberry Pi]
+    repo: https://github.com/HansaniKaumadi/motion-detection
 
-# Shown as unlabelled blocks on the chart and a short list on the Projects page.
 hardware:
   - {title: Wireless ECG board, month: "2025-12", team: true, repo: "https://github.com/HansaniKaumadi/Wireless_ECG"}
   - {title: Zero-gravity lifting mechanism, month: "2025-07", team: true, repo: "https://github.com/HansaniKaumadi/Zero-Gravity-Lifting-Mechanism"}

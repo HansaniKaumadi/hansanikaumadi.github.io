@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Archivo, Arial, Helvetica, sans-serif">
-  <rect width="640" height="330" fill="#fff"/>
-  <g font-size="20" fill="#4b4e5e"><text x="20" y="32">Gene</text><text x="20" y="238">After splicing</text></g>
-  <path d="M170 92H470" stroke="#1f2a8c" stroke-width="3"/>
-  <path d="M225 84l8 8-8 8M265 84l8 8-8 8M367 84l8 8-8 8M407 84l8 8-8 8" fill="none" stroke="#1f2a8c" stroke-width="2.5"/>
-  <path d="M20 66H170V118H20zM470 66H620V118H470z" fill="#1f2a8c"/>
-  <path d="M145 258H295V310H145zM299 258H449V310H299z" fill="#1f2a8c"/>
-  <g font-size="21" font-weight="600" text-anchor="middle" fill="#fff"><text x="95" y="99">Exon 1</text><text x="545" y="99">Exon 2</text><text x="220" y="291">Exon 1</text><text x="374" y="291">Exon 2</text></g>
-  <g font-size="21" text-anchor="middle" fill="#14151f"><text x="320" y="70">Intron</text><text x="190" y="142" font-weight="700">GT</text><text x="450" y="142" font-weight="700">AG</text><text x="190" y="168">donor</text><text x="450" y="168">acceptor</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Hanken Grotesk, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#e8f3f1"/>
+  <g font-size="20" fill="#48606a"><text x="40" y="58">Gene</text><text x="40" y="284">After splicing</text></g>
+  <path d="M200 128H440" stroke="#48606a" stroke-width="5"/>
+  <rect x="40" y="98" width="160" height="60" fill="#1259a8"/><rect x="440" y="98" width="160" height="60" fill="#17734f"/>
+  <rect x="160" y="304" width="160" height="60" fill="#1259a8"/><rect x="320" y="304" width="160" height="60" fill="#17734f"/>
+  <g font-size="22" font-weight="700" text-anchor="middle" fill="#fff"><text x="120" y="136">Exon 1</text><text x="520" y="136">Exon 2</text><text x="240" y="342">Exon 1</text><text x="400" y="342">Exon 2</text></g>
+  <g font-size="20" text-anchor="middle" fill="#10242b"><text x="320" y="112">Intron</text><text x="222" y="186" font-weight="700">GT</text><text x="418" y="186" font-weight="700">AG</text><text x="222" y="211">donor</text><text x="418" y="211">acceptor</text></g>
 </svg>
